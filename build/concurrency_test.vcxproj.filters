@@ -1,0 +1,70 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\NANDEESH\Desktop\Movie Ticket Booking\src\models\Seat.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\NANDEESH\Desktop\Movie Ticket Booking\src\models\Screen.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\NANDEESH\Desktop\Movie Ticket Booking\src\models\Movie.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\NANDEESH\Desktop\Movie Ticket Booking\src\models\Show.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\NANDEESH\Desktop\Movie Ticket Booking\src\models\Theater.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\NANDEESH\Desktop\Movie Ticket Booking\src\models\User.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\NANDEESH\Desktop\Movie Ticket Booking\src\models\Booking.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\NANDEESH\Desktop\Movie Ticket Booking\src\services\SeatLockService.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\NANDEESH\Desktop\Movie Ticket Booking\src\services\BookingService.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\NANDEESH\Desktop\Movie Ticket Booking\src\services\ShowService.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\NANDEESH\Desktop\Movie Ticket Booking\src\services\TheaterService.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\NANDEESH\Desktop\Movie Ticket Booking\src\managers\SeatManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\NANDEESH\Desktop\Movie Ticket Booking\src\managers\BookingManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\NANDEESH\Desktop\Movie Ticket Booking\src\managers\ShowManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\NANDEESH\Desktop\Movie Ticket Booking\src\utils\IdGenerator.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\NANDEESH\Desktop\Movie Ticket Booking\src\utils\Logger.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\NANDEESH\Desktop\Movie Ticket Booking\src\utils\TimeUtils.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\NANDEESH\Desktop\Movie Ticket Booking\src\utils\Config.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\NANDEESH\Desktop\Movie Ticket Booking\tests\ConcurrencyTest.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\NANDEESH\Desktop\Movie Ticket Booking\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{FD89F219-4EC7-34EF-AE2C-ED7B34BF7F78}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

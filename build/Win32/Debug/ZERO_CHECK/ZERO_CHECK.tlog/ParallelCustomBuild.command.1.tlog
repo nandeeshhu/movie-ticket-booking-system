@@ -1,0 +1,10 @@
+^C:\USERS\NANDEESH\DESKTOP\MOVIE TICKET BOOKING\BUILD\CMAKEFILES\39B1558B1D48FEE2857F582D60D510C0\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/NANDEESH/Desktop/Movie Ticket Booking" "-BC:/Users/NANDEESH/Desktop/Movie Ticket Booking/build" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/NANDEESH/Desktop/Movie Ticket Booking/build/MovieTicketBookingSystem.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

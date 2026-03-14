@@ -1,0 +1,6 @@
+C:/Users/NANDEESH/Desktop/Movie Ticket Booking/build/CMakeFiles/booking_cli.dir
+C:/Users/NANDEESH/Desktop/Movie Ticket Booking/build/CMakeFiles/booking_sim.dir
+C:/Users/NANDEESH/Desktop/Movie Ticket Booking/build/CMakeFiles/concurrency_test.dir
+C:/Users/NANDEESH/Desktop/Movie Ticket Booking/build/CMakeFiles/RUN_TESTS.dir
+C:/Users/NANDEESH/Desktop/Movie Ticket Booking/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/NANDEESH/Desktop/Movie Ticket Booking/build/CMakeFiles/ZERO_CHECK.dir
